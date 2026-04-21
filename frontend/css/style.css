@@ -162,3 +162,9 @@ main {
   grid-column: 1 / -1;
   font-size: 1rem;
 }
+.memes-count {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 15px 0 10px 0;
+    color: #333;
+}

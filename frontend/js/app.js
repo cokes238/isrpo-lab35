@@ -24,10 +24,16 @@ function createCardHTML(meme) {
 // Функция отрисовки мемов
 function renderMemes(memes) {
     loadingText.style.display = "none";
+    
+    // Обновляем счётчик мемов (НОВЫЙ КОД)
+    const memesCount = document.getElementById("memesCount");
+    memesCount.textContent = `Всего мемов: ${memes.length}`;
+    
     if (memes.length === 0) {
         memesGrid.innerHTML = '<p class="empty-text">Мемов пока нет. Добавьте первый!</p>';
         return;
     }
+    
     memesGrid.innerHTML = memes.map((meme) => createCardHTML(meme)).join("");
     
     // Навешиваем обработчики на кнопки удаления
